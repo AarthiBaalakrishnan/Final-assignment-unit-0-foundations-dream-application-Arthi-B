@@ -44,4 +44,4 @@ for (let i = 0; i < products.length; i++) {
 
 //product feature logic
 let requestMessage = "User requested product:" + requestedProduct;
-console.log(requestMessage);
+console.log("Requested product" + requestMessage + " is availble now");
