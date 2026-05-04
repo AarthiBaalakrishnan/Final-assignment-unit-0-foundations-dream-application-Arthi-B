@@ -1,0 +1,47 @@
+//Pseudo code
+
+//Store list of products with price
+//Track the price changes
+//Notify the user when the price drops
+//Add feature to request the user for a new product
+//use loop to monitor the product
+
+//Values, Data Types, and Operations
+
+let productName = "Sofa";
+let oldPrice = 1500;
+let newPrice = 1350;
+
+//Stringing Characters Together
+
+let message = productName + "price dropped from $" + oldPrice + " to $" + newPrice;
+console.log(message);
+
+//Control Structures and Logic
+
+if (newPrice < oldPrice) {
+console.log("Price drop alert!");
+} else {
+  console.log("No price change!");
+}
+
+//Building Arrays
+
+let products = ["Sofa", "Table", "Watch"];
+let prices = [1500, 750, 300];
+
+//Using Arrays
+
+let requestedProduct = "Coffee maker";
+products.push(requestedProduct);
+prices.push(150);
+console.log("Updated products:", products);
+
+//Working With Loops
+for (let i = 0; i < products.length; i++) {
+ console.log(products[i] + "costs $" + prices[i]);
+}
+
+//product feature logic
+let requestMessage = "User requested product:" + requestedProduct;
+console.log(requestMessage);
